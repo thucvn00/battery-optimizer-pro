@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Battery Optimizer Pro</string>
+    <string name="accessibility_service_label">Battery Optimizer Pro Monitor</string>
+    <string name="accessibility_service_description">Theo dõi ứng dụng đang hiển thị trên màn hình để phục vụ Resource Monitor trong giới hạn của Android. Không thu thập dữ liệu riêng tư.</string>
+    <string name="notification_channel_name">Battery Optimizer Session</string>
+    <string name="notification_channel_desc">Duy trì phiên tối ưu mô phỏng, Resource Monitor và phát media đồng thời.</string>
+</resources>

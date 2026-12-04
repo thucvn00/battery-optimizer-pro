@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:background="#CC111820"
+    android:orientation="vertical"
+    android:padding="10dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="RESOURCE MONITOR"
+            android:textColor="#00FF9C"
+            android:textSize="11sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/btnCloseMonitor"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingStart="8dp"
+            android:paddingEnd="4dp"
+            android:text="✕"
+            android:textColor="#FF6B6B"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvOverlayApp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="App: N/A"
+        android:textColor="#FFFFFF"
+        android:textSize="11sp" />
+
+    <TextView
+        android:id="@+id/tvOverlayDuration"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Mở: 0s"
+        android:textColor="#CBD5E1"
+        android:textSize="11sp" />
+
+    <TextView
+        android:id="@+id/tvOverlayRam"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="RAM: N/A"
+        android:textColor="#CBD5E1"
+        android:textSize="11sp" />
+
+    <TextView
+        android:id="@+id/tvOverlayCpu"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="CPU: N/A"
+        android:textColor="#CBD5E1"
+        android:textSize="11sp" />
+
+    <TextView
+        android:id="@+id/tvOverlayBattery"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Pin: N/A"
+        android:textColor="#CBD5E1"
+        android:textSize="11sp" />
+
+</LinearLayout>
